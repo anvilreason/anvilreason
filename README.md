@@ -8,7 +8,7 @@
 
 | Skill | 一句话说明 | 当前版本 | 快速直达 |
 | :--- | :--- | :--- | :--- |
-| **[talking-head-script-skill](https://github.com/anvilreason/talking-head-script-skill)** | **口播文案撰写 Skill**：灵魂五问人群对齐 + 人设问句强 Hook + 2 到 3 分钟精炼体量 + 彻底去 AI 味与聊天式零门槛口语 + 主流工具泛化 + 中段短平快专属口令免费 CTA + 祛魅收尾与固定签名 + 统一宋体 Word 交付规范 | `v4.2.0` | [查看 & 一键复制](https://github.com/anvilreason/talking-head-script-skill) |
+| **[talking-head-script-skill](https://github.com/anvilreason/talking-head-script-skill)** | **口播文案撰写 Skill**：灵魂五问与口径隔离 + 双模式篇幅弹性（2 到 3 分钟快实操 vs 4.5 到 6 分钟深度观点）+ 替观众演内心 OS 与灵魂拷问 + 正反辩证与总方法论收网 + 中段 CTA 分场景开关 + 结尾深一层补刀 + 统一宋体 Word 交付规范 | `v4.3.0` | [查看 & 一键复制](https://github.com/anvilreason/talking-head-script-skill) |
 | **[talking-head-cut-skill](https://github.com/anvilreason/talking-head-cut-skill)** | **口播精剪 Skill**：4:3 商业科技电影画幅 + 前置示波器自动调色 + 内置 Remotion 猛入缓停与运动模糊 + 单机位 4K 120% 伪双机位推镜 + 暗灰圆角放大录屏 + ±1 帧词级卡点话毕即撤 + 25ms 波形精剪，开箱即用 | `v5.0.0` | [查看 & 一键复制](https://github.com/anvilreason/talking-head-cut-skill) |
 
 ---
