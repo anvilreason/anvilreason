@@ -9,7 +9,7 @@
 | Skill | 一句话说明 | 当前版本 | 快速直达 |
 | :--- | :--- | :--- | :--- |
 | **[talking-head-script-skill](https://github.com/anvilreason/talking-head-script-skill)** | **口播文案撰写 Skill**：灵魂五问与口径隔离 + 双模式篇幅弹性（2 到 3 分钟快实操 vs 4.5 到 6 分钟深度观点）+ 替观众演内心 OS 与灵魂拷问 + 正反辩证与总方法论收网 + 中段 CTA 分场景开关 + 结尾深一层补刀 + 统一宋体 Word 交付规范 | `v4.3.0` | [查看 & 一键复制](https://github.com/anvilreason/talking-head-script-skill) |
-| **[talking-head-cut-skill](https://github.com/anvilreason/talking-head-cut-skill)** | **口播精剪 Skill**：原片光影自适应调色与配色 + 暖香槟金胶囊单行字幕 + 人物背后抠像巨字（严禁底层推拉冲突）+ 话题呼应全屏素材与右上角画中画 + 重点密集商业科技 SFX + 25ms 波形精剪 + 剪完自动交付实时热点抖音/小红书爆款标题与标签 | `v5.1.0` | [查看 & 一键复制](https://github.com/anvilreason/talking-head-cut-skill) |
+| **[talking-head-cut-skill](https://github.com/anvilreason/talking-head-cut-skill)** | **口播精剪 Skill**：双画幅同步交付（竖版 `4:5` 全平台 + 横版 `16:9` B 站/YouTube，单项目双时间轴可视待审）+ 商业正版 MCP 素材闭环（Storyblocks 4K B-roll 防裁切选片 + Epidemic Sound 分轨 BGM/母带 SFX）+ 原片光影自适应调色与暖香槟金胶囊字幕 + 人物背后抠像巨字 + 25ms 波形精剪 + 剪完自动交付实时热点抖音/小红书爆款标题与标签 | `v5.2.0` | [查看 & 一键复制](https://github.com/anvilreason/talking-head-cut-skill) |
 
 ---
 
