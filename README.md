@@ -10,7 +10,7 @@
 | :--- | :--- | :--- | :--- |
 | **[talking-head-script-skill](https://github.com/anvilreason/talking-head-script-skill)** | **口播文案撰写 Skill**：灵魂五问与选题角色/人口池锁定 + 黄金 3 - 5 秒 5 大钩子公式与 3 种自杀式开头禁区 + 双模式篇幅弹性 + 好口播 5 把删改剪刀 + 全链路 CTA 分场景开关与三大高权互动比值（藏/转/评）设计 + 10 大镜头真实口语抓手 + 统一宋体 Word 交付规范 | `v4.4.0` | [查看 & 一键复制](https://github.com/anvilreason/talking-head-script-skill) |
 | **[talking-head-cut-skill](https://github.com/anvilreason/talking-head-cut-skill)** | **口播精剪 Skill**：全平台统一 `3:4` 真 4K + 默认 `1.1x` 保调定轨 + 全片 Claude 暖米白纸感 MG（淘汰黑底 AI 框）+ 严格言出法随零剧透与防孤字折行 + 圆形小窗三铁律（B-Roll 彻底消窗/MG 左下固定居中）+ B-Roll 零重复 4K 原档防绿幕 + 整句深炭黑胶囊字幕中文零空格 + 商业科技与情绪跟随双层 SFX | `v5.4.0` | [查看 & 一键复制](https://github.com/anvilreason/talking-head-cut-skill) |
-| **[talking-head-publish-skill](https://github.com/anvilreason/talking-head-publish-skill)** | **封面制作与多平台分发 Skill**：`Noto Sans SC` 极粗 `1:1` 正方形字形高 CTR 封面自动渲染（10 - 14 字情绪红词/防卖课红线 + 竖版 3:4 / 横版 4:3 + 百家号双封面）+ Canva 可画同步 + 12 平台爆款标题公式与热点适配（11 视频平台 + CSDN 文章）+ 4K 60fps 分平台无损直传 + 18 - 24h 防冷启动互搏与 5 分钟首评破冰 SOP + 蚁小二 `yxer` CLI 安全门禁 | `v2.1.0` | [查看 & 一键复制](https://github.com/anvilreason/talking-head-publish-skill) |
+| **[talking-head-publish-skill](https://github.com/anvilreason/talking-head-publish-skill)** | **封面制作与多平台分发 Skill**：`Noto Sans SC` 极粗 `1:1` 正方形字形高 CTR 封面自动渲染（10 - 14 字情绪红词/防卖课红线 + 竖版 3:4 / 横版 4:3 + 百家号双封面）+ Canva 可画同步 + 12 平台爆款标题公式与热点适配（11 视频平台 + CSDN 文章）+ 描述词分点自动换行防折叠（HTML 独立 `<p>` 分段 + 纯文本双换行）+ 4K 60fps 分平台无损直传 + 18 - 24h 防冷启动互搏与 5 分钟首评破冰 SOP + 蚁小二 `yxer` CLI 安全门禁 | `v2.2.0` | [查看 & 一键复制](https://github.com/anvilreason/talking-head-publish-skill) |
 
 ---
 
